@@ -1,0 +1,9 @@
+{
+  "folders": [
+    { "path": "." },
+    { "path": "../embedded_orchestration" }
+  ],
+  "settings": {
+    "cmake.buildDirectory": "${workspaceFolder:IHM03}/.build"
+  }
+}
